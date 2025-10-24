@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Virtual SMS Router - Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Virtual SMS Router</h1>
+
+    <section>
+      <h2>Create virtual number</h2>
+      <button id="genBtn">Generate Virtual Number</button>
+      <pre id="genResult"></pre>
+    </section>
+
+    <section>
+      <h2>Link virtual → real</h2>
+      <select id="virtualSelect"></select>
+      <input id="realInput" placeholder="+2547..." />
+      <button id="linkBtn">Link Number</button>
+      <pre id="linkResult"></pre>
+    </section>
+
+    <section>
+      <h2>Mappings</h2>
+      <button id="refreshMap">Refresh Mappings</button>
+      <pre id="mapOut"></pre>
+    </section>
+
+    <section>
+      <h2>Inbox</h2>
+      <button id="refreshInbox">Refresh Inbox</button>
+      <pre id="inboxOut">No messages yet</pre>
+    </section>
+
+    <section>
+      <h2>Send SMS</h2>
+      <input id="sendTo" placeholder="+2547..." />
+      <textarea id="sendText" placeholder="Message"></textarea>
+      <button id="sendBtn">Send</button>
+      <pre id="sendResult"></pre>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
